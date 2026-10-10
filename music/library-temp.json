@@ -55,6 +55,15 @@
       "lyrics": "Hanouzam.lrc",
       "title_fa": "هنوزم",
       "genre": "Persian Pop"
+    },
+    {
+      "id": "atena",
+      "title": "Atena",
+      "audio": "Atena.mp3",
+      "cover": "Atena.JPG",
+      "lyrics": "Atena.lrc",
+      "title_fa": "آتنا",
+      "genre": "Persian Hip-Hop & R&B"
     }
   ]
 }
