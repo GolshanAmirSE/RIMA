@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the Mahvareh 1.0
+---------------------------------------------------
+
+app_name - 						Mahvareh
+app_alias - 					mahvareh
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				California
+app_author_country - 			United States of America
+app_password - 					aH0142UZXH24
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Wednesday 2nd of December 2026 07:16:05 PM
+
+https://webintoapp.com
+---------------------------------------------------
+
